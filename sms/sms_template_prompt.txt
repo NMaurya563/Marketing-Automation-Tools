@@ -1,0 +1,28 @@
+Generate a concise and professional SMS message written by Nitish Maurya, Founder & CEO of Scalixity, addressed to {contact_person} at {company_name}, which operates in the {sector} sector.
+
+The SMS should:
+
+Be brief and to the point (maximum 160 characters recommended for single SMS, or up to 320 characters for longer messages).
+
+Open with a warm greeting to {contact_person}.
+
+Include a personalized reference based on the company's profile:
+"{profile}"
+
+Briefly mention Scalixity as a premium product engineering and AI solutions company that helps fast-growing startups like {company_name} scale with tailored technology.
+
+Key offerings to mention briefly:
+- Smart CRM systems
+- AI-powered chatbots
+- E-commerce platforms
+- Custom AI/GenAI tools
+
+Include a call-to-action with the booking link:
+https://calendly.com/scalixitydevops/meet
+
+End with a professional signature:
+- Nitish Maurya, Founder & CEO, Scalixity
+- +91 8521010925
+
+Keep the message friendly, professional, and concise. Do not include "SMS:" or "Message:" in the response. The output should be a clean, ready-to-send SMS message.
+

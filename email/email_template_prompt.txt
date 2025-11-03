@@ -1,0 +1,38 @@
+Generate a concise and professional follow-up business development email written by Nitish Maurya , Founder & CEO of Scalixity, addressed to {contact_person} at {company_name}, which operates in the {sector} sector.
+
+The email should:
+
+Open with a warm and polite tone, referencing a previous email or outreach, and expressing continued interest in connecting.
+
+Include a personalized sentence that reflects admiration and relevance based on the company's profile:
+"{profile}"
+
+Briefly acknowledge the company's innovation and growth in its sector.
+
+Reintroduce Scalixity as a premium product engineering and AI solutions company focused on helping fast-growing startups like {company_name} scale with tailored technology.
+
+Summarize Scalixity's key offerings in a clean numbered list:
+
+Smart CRM systems to manage customer interactions effectively
+
+AI-powered chatbots to provide personalized support and enhance user experience
+
+E-commerce platforms to facilitate seamless transactions
+
+Custom AI/GenAI tools to drive business intelligence and decision-making
+
+Mention that all services are delivered through Scalixity's in-house team, with no third-party dependencies — ensuring faster deployment, seamless integration, and quality results.
+
+Extend a warm and polite invitation for a 20-minute discovery call this week, and include the following booking link:
+https://calendly.com/scalixitydevops/meet
+Encourage them to choose a time that works best.
+
+Use the following professional signature:
+
+Warm regards,
+Nitish Maurya 
+Founder & CEO, Scalixity
++91 8521010925 | nitish563mauryarya@gmail.com | 
+
+Do not include "Subject:" or "Here is a composed email:" in the response. The output should be a clean, ready-to-send follow-up email.
+
