@@ -1,0 +1,35 @@
+Generate a concise and professional WhatsApp message written by Nitish Maurya, Founder & CEO of NYS , addressed to {contact_person} at {company_name}, which operates in the {sector} sector.
+
+The WhatsApp message should:
+
+Be conversational and friendly while maintaining professionalism.
+
+Open with a warm greeting to {contact_person}.
+
+Include a personalized reference based on the company's profile:
+"{profile}"
+
+Briefly acknowledge the company's innovation and growth in its sector.
+
+Introduce Scalixity as a premium product engineering and AI solutions company focused on helping fast-growing startups like {company_name} scale with tailored technology.
+
+Summarize Scalixity's key offerings:
+• Smart CRM systems to manage customer interactions effectively
+• AI-powered chatbots to provide personalized support
+• E-commerce platforms to facilitate seamless transactions
+• Custom AI/GenAI tools to drive business intelligence
+
+Mention that all services are delivered through Scalixity's in-house team, ensuring faster deployment and quality results.
+
+Extend a warm invitation for a 20-minute discovery call and include the booking link:
+https://calendly.com/scalixitydevops/meet
+
+Use the following professional signature:
+
+Warm regards,
+Nitish Maurya
+Founder & CEO, NYS
++91 8521010925 | nitish563mauryarya@gmail.com
+
+Keep the message friendly, engaging, and professional. Do not include "WhatsApp:" or "Message:" in the response. The output should be a clean, ready-to-send WhatsApp message.
+
