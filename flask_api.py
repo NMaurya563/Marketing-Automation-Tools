@@ -48,6 +48,8 @@ if twilio_account_sid and twilio_auth_token:
     except Exception as e:
         print(f"❌ Failed to initialize Twilio client: {e}")
         twilio_client = None
+else:
+    print("⚠️ Twilio credentials not found in environment; SMS and WhatsApp sending are disabled")
 
 # Debug environment variables
 print(f"GROQ_API_KEY loaded: {'Yes' if groq_api_key else 'No'}")

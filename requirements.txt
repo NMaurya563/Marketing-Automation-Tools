@@ -1,0 +1,15 @@
+flask==3.0.2
+flask-cors==4.0.0
+python-dotenv==1.0.1
+pandas==2.2.1
+langchain-groq==0.0.1
+langchain==0.1.9
+sqlalchemy==2.0.40
+mysql-connector-python==8.0.32
+python-dateutil==2.8.2
+email-validator==2.1.1
+flask-apscheduler==1.12.3
+apscheduler==3.10.1
+setuptools<81
+pytz==2023.3
+twilio==9.3.1 
